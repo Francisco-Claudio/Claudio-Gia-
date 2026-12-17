@@ -1,0 +1,4 @@
+- Limpar placeholder "Bacia do Rio São Francisco" na legenda de Figuras e Imagens.
+- Manter 11 capítulos + Anexo Técnico (ou remover Capítulo 12 vazio).
+- Pré-preencher Ficha Catalográfica (Claudio Gia, Revisão: Maria Bezerra de Lima, CDD 523.51, CDU 523.681, Macau/RN 2026) na tela Licenças e Publicação.
+- Corrigir Exportação PDF usando html2pdf.js com download direto via Blob (capa, orelhas, folha de rosto, ficha catalográfica, sumário, capítulos, tabela SIRGAS 2000 P-01 a P-08, mapas M-02 a M-04 e contracapa).
